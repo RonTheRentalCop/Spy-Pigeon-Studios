@@ -465,3 +465,24 @@ footer a { color: var(--pink); }
 @media (prefers-reduced-motion: reduce) {
     .offer-button { transition: none; }
 }
+
+/* Steam get + languages (added for the Steam move) */
+.steam-get > h2, .steam-get > .intro, .steam-get > .script { text-align: center; }
+.steam-get .center { margin: 10px 0; }
+.button.is-disabled {
+    background: #CFC6BB;
+    color: #6E655C;
+    border-color: #CFC6BB;
+    box-shadow: none;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+.button.ghost-link { background: transparent; color: var(--pink-shadow); box-shadow: none; border: 1px solid var(--pink); }
+.lang-title { text-align: center; margin: 40px 0 16px; }
+.lang-wrap { max-width: 720px; margin: 0 auto; overflow-x: auto; border: 1px solid var(--shadow); border-radius: 14px; }
+.lang-table { width: 100%; border-collapse: collapse; font-size: 16px; background: var(--light-cream); }
+.lang-table th, .lang-table td { padding: 10px 14px; border-bottom: 1px solid var(--shadow); text-align: center; }
+.lang-table thead th { background: var(--cream); font-family: "Kalam", cursive; font-weight: 400; position: sticky; top: 0; }
+.lang-table tbody th { text-align: left; font-weight: 400; white-space: nowrap; }
+.lang-table tbody tr:last-child th, .lang-table tbody tr:last-child td { border-bottom: 0; }
+.lang-table .yes { color: var(--vine); font-weight: 700; }

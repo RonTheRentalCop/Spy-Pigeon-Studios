@@ -447,6 +447,13 @@ footer a { color: var(--pink); }
 
 .offer-button:hover { transform: translateY(-2px); }
 .offer-button:focus-visible { outline: 3px solid var(--light-cream); outline-offset: 3px; }
+.offer-button.is-disabled {
+    background: #CFC6BB;
+    color: #6E655C;
+    box-shadow: none;
+    cursor: not-allowed;
+    pointer-events: none;
+}
 .offer-left { font-family: "Caveat", cursive; font-weight: 700; font-size: 24px; }
 
 @media (max-width: 860px) {
